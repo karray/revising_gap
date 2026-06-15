@@ -1,0 +1,24 @@
+[project]
+name = "revising_gap"
+version = "0.1.0"
+description = "Minimal reproduction code for the GAP / dense-readout experiments (ImageNet, ImageNet-A, MS-COCO, and the synthetic multi-object dataset)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.4",
+    "torchvision>=0.19",
+    "timm>=1.0.24",
+    "pycocotools>=2.0.7",
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "pillow>=10.0",
+    "matplotlib>=3.8",
+    "tqdm>=4.66",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["revising_gap*"]
